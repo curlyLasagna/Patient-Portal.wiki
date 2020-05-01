@@ -1,3 +1,7 @@
+To get to the insurance information page: 
+1. Click 'About me' to expand the selection in the main menu
+2. Click 'Insurance Information'
+
 ![](https://i.ibb.co/8gwZ4bV/Insurance-Info.jpg)
 
 To enter your insurance information, you have to:
