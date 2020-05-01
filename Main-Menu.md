@@ -7,4 +7,4 @@
 ### Expanding 'About me'
 ![](https://i.ibb.co/N649jL6/main-Menu-Expanded.jpg)
 
-* Expand about me to open more options related that show and update information about you
+* Click 'About me' to expand more options related that show and update information about you
