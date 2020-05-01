@@ -11,4 +11,4 @@ To access billing:
 ![](https://i.ibb.co/6FhGqHg/curren-Bill.jpg)
 
 ### Historical Bill 
-![](https://ibb.co/CwLPXjj)
+![](https://i.ibb.co/0n5sW00/hist-Bill-View.jpg)
