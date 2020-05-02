@@ -29,6 +29,6 @@ To get to the Appointments page:
 (Changing the calendar to a list in the future)
 Select a date that you have an appointment in, and press submit to cancel that appointment date 
 
-https://i.ibb.co/689xbhp/cancel-Message.jpg
+![](https://i.ibb.co/689xbhp/cancel-Message.jpg)
 
-A confirmation message will appear after you clicked submit
+A confirmation message will appear after you click submit
