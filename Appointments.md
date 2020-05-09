@@ -1,34 +1,16 @@
-To get to the Appointments page:
+Upcoming appointments are shown in the main menu<br>
+It shows information about each appointments, such as the date, time, the doctor you'll be having the appointment with and it's status.<br> 
+To cancel an appointment
+1. Select the appointment you'd like to cancel by clicking the check box to the appointment
+2. Click the red delete button on the bottom left
+![](https://i.ibb.co/rwfpKLN/appointment-Cancel.jpg)
+3. A prompt will appear to confirm your decision
+![](https://i.ibb.co/GPw2WtT/appt-Cancel-Confirmaiton.jpg)
+4. A request will be sent that you've decided to cancel the appointment
 
-1. Click 'About me' to expand the selection in the main menu
-2. Click 'Appointments'
-
-![](https://i.ibb.co/HDgYvq4/appointment-Main.jpg)
-
-* Press 'Schedule' if you'd like to schedule an appointment
-* Press 'Upcoming' to see if you have any upcoming appointments
-* Press 'Cancel' if you'd like to cancel any appointments
-
-### Schedule an appointment
-
-![](https://i.ibb.co/zJMSVBH/appointment-Schedule.jpg)
-
-* Pick a date from the calendar and press 'Submit' to request that appointment date
-* Press 'Previous' to go back to the appointment main menu
-
-### Upcoming appointment
-
-![](https://i.ibb.co/zbJm5Qh/appointment-Upcoming.jpg)
-
-* A calendar will show with your upcoming appointments
-
-### Cancellation 
-
-![](https://i.ibb.co/GpTdjYd/appointment-Cancel.jpg)
-
-(Changing the calendar to a list in the future)
-Select a date that you have an appointment in, and press submit to cancel that appointment date 
-
-![](https://i.ibb.co/689xbhp/cancel-Message.jpg)
-
-A confirmation message will appear after you click submit
+To request an appointment
+1. Click the 'request appointment +' button on the top right side of the list of appointments
+2. A window will appear that shows a calendar on the date you'd like to set the appointment
+3. Enter the time you'd like to request the appointment
+4. Click submit
+5. A prompt will appear to notify you that your requested appointment has been sent
